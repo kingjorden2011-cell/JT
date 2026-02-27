@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Changed_911 Fanbase</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  overflow-x:hidden;
+  animation:bgFlash 8s infinite;
+}
+@keyframes bgFlash{
+  0%{background:white;}
+  25%{background:red;}
+  50%{background:black;}
+  75%{background:white;}
+  100%{background:red;}
+}
+
+header{
+  background: rgba(0,0,0,0.7);
+  padding:15px;
+  text-align:center;
+  color:#ff0000;
+  font-size:2rem;
+  text-shadow:0 0 10px #ff0000;
+}
+
+/* Hamburger menu */
+#menuBtn{
+  position:fixed;
+  top:15px;
+  left:15px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-around;
+  width:30px;
+  height:25px;
+  cursor:pointer;
+  z-index:1000;
+}
+#menuBtn div{
+  height:4px;
+  background:black;
+  border-radius:2px;
+  transition:0.3s;
+}
+nav{
+  position:fixed;
+  top:0; left:-250px;
+  width:250px;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+  display:flex;
+  flex-direction:column;
+  padding:50px 20px;
+  transition:0.3s;
+  gap:20px;
+}
+nav.active{left:0;}
+nav button{
+  background:transparent;
+  border:none;
+  font-size:1.5rem;
+  color:#fff;
+  cursor:pointer;
+  text-align:left;
+}
+nav button:hover{color:black;}
+
+section{
+  display:none;
+  padding:20px;
+  min-height:100vh;
+  color:#fff;
+}
+section.active{display:block;}
+
+/* Videos */
+.video-gallery{
+  display:grid;
+  gap:15px;
+  justify-content:center;
+}
+.video-item{
+  background:rgba(0,0,0,0.5); padding:10px; border-radius:10px; box-shadow:0 0 10px #ff0000;
+}
+.video-item iframe{width:100%; aspect-ratio:16/9; border-radius:8px;}
+.note{
+  text-align:center;
+  margin-bottom:15px;
+  font-size:1.1rem;
+  font-weight:bold;
+}
+
+/* Buttons */
+.btn{
+  display:inline-block;
+  padding:12px 25px;
+  margin-top:10px;
+  color:#fff;
+  background:black;
+  border-radius:10px;
+  font-weight:bold;
+  text-decoration:none;
+  box-shadow:0 0 10px #ff0000;
+  transition:0.3s;
+}
+.btn:hover{color:#ff0000; background:#fff; box-shadow:0 0 20px #ff0000;}
+
+/* Store & Membership */
+.store-grid, .membership-grid{display:grid; gap:15px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));}
+.store-item, .membership-item{
+  background:rgba(0,0,0,0.6);
+  padding:15px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 0 10px #ff0000;
+  position:relative;
+}
+
+/* Falling animations */
+.falling{
+  position:absolute;
+  top:-50px;
+  font-size:1.2rem;
+  animation:fall 5s linear infinite;
+}
+@keyframes fall{
+  0%{top:-50px; transform:rotate(0deg);}
+  100%{top:100vh; transform:rotate(360deg);}
+}
+
+/* Stars for membership */
+.star{
+  position:absolute;
+  width:2px;
+  height:2px;
+  background:white;
+  animation:twinkle 3s infinite alternate;
+}
+@keyframes twinkle{
+  0%{opacity:0.2;}
+  100%{opacity:1;}
+}
+
+/* Responsive Video Grids */
+@media(min-width:768px){
+  .video-gallery{grid-template-columns:repeat(2,1fr);}
+}
+@media(min-width:1024px){
+  .video-gallery{grid-template-columns:repeat(3,1fr);}
+}
+</style>
+</head>
+<body>
+
+<header>Changed_911 Fanbase</header>
+
+<!-- Hamburger -->
+<div id="menuBtn">
+  <div></div><div></div><div></div>
+</div>
+
+<nav id="sideNav">
+  <button onclick="showSection('videos')">▶️ YouTube</button>
+  <button onclick="showSection('donate')">💰 Donations</button>
+  <button onclick="showSection('store')">🛍️ Store</button>
+  <button onclick="showSection('membership')">✨ Membership</button>
+</nav>
+
+<!-- Videos Page -->
+<section id="videos" class="active">
+  <div class="note">Welcome to my channel! Enjoy my latest shorts and videos. Thanks for supporting me! ❤️</div>
+  <div class="video-gallery">
+    <div class="video-item">
+      <iframe src="https://www.youtube.com/embed/5DVOHSfu-Rg" frameborder="0" allowfullscreen></iframe>
+    </div>
+    <div class="video-item">
+      <iframe src="https://www.youtube.com/embed/HlRLQPEar_s" frameborder="0" allowfullscreen></iframe>
+    </div>
+    <div class="video-item">
+      <iframe src="https://www.youtube.com/embed/SWjdiKmcyWk" frameborder="0" allowfullscreen></iframe>
+    </div>
+    <div class="video-item">
+      <iframe src="https://www.youtube.com/embed/FEchPgDbZyg" frameborder="0" allowfullscreen></iframe>
+    </div>
+    <div class="video-item">
+      <iframe src="https://www.youtube.com/embed/n-4ozkbqi9s" frameborder="0" allowfullscreen></iframe>
+    </div>
+    <div class="video-item">
+      <iframe src="https://www.youtube.com/embed/vlazFqqYTNM" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Donations Page -->
+<section id="donate">
+  <h2>Support Me</h2>
+  <a href="https://studio.buymeacoffee.com/dashboard" class="btn">💰 Apple Pay / Buy Me a Coffee</a>
+</section>
+
+<!-- Store Page -->
+<section id="store">
+  <h2>Store</h2>
+  <div class="store-grid">
+    <div class="store-item">Fan Hoodie<br><a href="https://studio.buymeacoffee.com/dashboard" class="btn">Buy</a></div>
+    <div class="store-item">Sticker Pack<br><a href="https://studio.buymeacoffee.com/dashboard" class="btn">Buy</a></div>
+    <div class="store-item">Poster<br><a href="https://studio.buymeacoffee.com/dashboard" class="btn">Buy</a></div>
+  </div>
+</section>
+
+<!-- Membership Page -->
+<section id="membership">
+  <h2>✨ MEMBERSHIP ✨</h2>
+  <p>Join for just $20/year!</p>
+  <p style="color:red;font-weight:bold;">Flash Sale! 24 hours only!</p>
+  <a href="https://studio.buymeacoffee.com/dashboard" class="btn">Join Now</a>
+</section>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const sideNav = document.getElementById('sideNav');
+menuBtn.onclick = ()=>{ sideNav.classList.toggle('active'); }
+
+function showSection(id){
+  document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  sideNav.classList.remove('active');
+}
+
+// Falling animations
+const donationPage = document.getElementById('donate');
+const storePage = document.getElementById('store');
+const videosPage = document.getElementById('videos');
+const membershipPage = document.getElementById('membership');
+
+// Money rain for donations
+function createMoney(){
+  const money = document.createElement('div');
+  money.className='falling';
+  money.style.left=Math.random()*100+'%';
+  money.innerText='💸';
+  donationPage.appendChild(money);
+  setTimeout(()=>money.remove(),5000);
+}
+setInterval(createMoney,300);
+
+// MERCH rain for store
+function createMerch(){
+  const merch = document.createElement('div');
+  merch.className='falling';
+  merch.style.left=Math.random()*100+'%';
+  merch.innerText='MERCH';
+  storePage.appendChild(merch);
+  setTimeout(()=>merch.remove(),5000);
+}
+setInterval(createMerch,400);
+
+// YouTube symbols for videos
+function createYT(){
+  const yt = document.createElement('div');
+  yt.className='falling';
+  yt.style.left=Math.random()*100+'%';
+  yt.innerText='▶️';
+  videosPage.appendChild(yt);
+  setTimeout(()=>yt.remove(),5000);
+}
+setInterval(createYT,350);
+
+// Stars for membership
+for(let i=0;i<50;i++){
+  const star=document.createElement('div');
+  star.className='star';
+  star.style.top=Math.random()*100+'vh';
+  star.style.left=Math.random()*100+'vw';
+  star.style.width=Math.random()*3+1+'px';
+  star.style.height=star.style.width;
+  membershipPage.appendChild(star);
+}
+</script>
+
+</body>
+</html>
